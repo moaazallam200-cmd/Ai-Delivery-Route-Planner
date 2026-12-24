@@ -31,14 +31,3 @@ A self-contained, 3,200+ line modular AI engineering project that solves **urban
 
 ![Route Planner Visual](screenshots/02_results_visual.png)
 
-## Repository Structure
-```
-02-ai-delivery-route-planner/
-├── ai_delivery_route_planner.ipynb   # Complete 9-module Colab edition
-├── README.md
-├── requirements.txt
-├── FREELANCE_DESCRIPTION.md
-└── screenshots/
-    ├── 01_title_card.png
-    └── 02_results_visual.png
-```
